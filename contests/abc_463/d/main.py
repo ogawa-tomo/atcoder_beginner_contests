@@ -44,8 +44,10 @@ def schedule_possible(n: int, x: int):
         if prev_interval is None or prev_interval.right + x <= interval.left:
             prev_interval = interval
             count += 1
+            if count == n:
+                return True
 
-    return count >= n
+    return False
 
 
 # K個を選びつつ空けられる間隔xの最大値
