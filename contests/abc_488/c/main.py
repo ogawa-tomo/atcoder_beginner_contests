@@ -1,3 +1,5 @@
+# AC
+# コンテスト提出
 N = int(input())
 S = list(map(int, list(input())))
 
