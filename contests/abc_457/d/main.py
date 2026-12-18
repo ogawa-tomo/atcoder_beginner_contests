@@ -38,5 +38,5 @@ def is_ok(x: int):
     return True
 
 
-x = most_right_ok(1, A[0] + K, is_ok)
-print(x)
+answer = most_right_ok(1, A[0] + K, is_ok)
+print(answer)
