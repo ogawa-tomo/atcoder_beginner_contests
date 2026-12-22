@@ -1,3 +1,5 @@
+# AC
+# コンテスト提出
 import sys
 
 sys.setrecursionlimit(10**9)  # 10^9が限界らしく、10^10にするとREになっちゃった
