@@ -94,11 +94,9 @@ for i in range(N):
     from_node = nodes[A[i] - 1]
     from_node.to_nodes.append(to_node)
 
-cd = CycleDetection(nodes)
 answer = 0
-cycles = cd.get_cycles()
+cycles = get_cycles(nodes)
 for cycle in cycles:
-    if len(cycle) > 1:
-        answer += len(cycle)
+    answer += len(cycle)
 
 print(answer)
