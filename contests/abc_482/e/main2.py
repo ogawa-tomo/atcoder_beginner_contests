@@ -41,14 +41,15 @@ class GetPath:
         self.start = start
         self.goal = goal
         self.path: list[Node] = []
+        self.visited: defaultdict[Node, bool] = defaultdict(bool)
 
     def dfs(self, node: Node):
-        node.visited = True
+        self.visited[node] = True
         if node == self.goal:
             self.path.append(node)
             return True
         for to_node in node.to_nodes:
-            if not to_node.visited and self.dfs(to_node):
+            if not self.visited[to_node] and self.dfs(to_node):
                 self.path.append(node)
                 return True
         return False
@@ -60,8 +61,6 @@ class GetPath:
 
 
 def get_path(nodes: list[Node], start: Node, goal: Node):
-    for node in nodes:
-        node.visited = False
     gp = GetPath(nodes, start, goal)
     return gp.get_path()
 
