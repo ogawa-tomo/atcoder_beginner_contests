@@ -1,4 +1,5 @@
 # MLE
+# O(10^6)の配列をO(10^6)個作るから
 from collections import deque
 
 dirs = ["U", "D", "L", "R"]
